@@ -1,0 +1,16 @@
+{
+  "name": "cofy-api",
+  "type": "module",
+  "engines": {
+    "node": ">=18 <22"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16",
+    "ethers": "^6",
+    "express": "^4",
+    "node-fetch": "^3"
+  }
+}
